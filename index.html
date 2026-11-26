@@ -96,12 +96,12 @@
   .cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:stretch}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font-weight:800;border-radius:14px;padding:14px 20px;font-size:16px;line-height:1.2;border:1.5px solid transparent;min-height:54px;transition:transform .15s ease, box-shadow .15s ease}
   .btn:active{transform:scale(.98)}
-  .btn-play{background:#111;color:#fff;box-shadow:var(--shadow);flex:1 1 240px}
+  .btn-play{background:#111;color:#fff;flex:1 1 200px}
   @media (prefers-color-scheme: dark){.btn-play{background:#fff;color:#111}}
   .btn-play small{display:block;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;opacity:.75}
   .btn-play span{font-size:17px}
   .btn-play .play-mark{font-size:22px}
-  .btn-telegram{background:var(--telegram);color:#fff;flex:1 1 200px}
+  .btn-telegram{background:var(--telegram);color:#fff;box-shadow:var(--shadow);flex:1 1 240px}
   .btn-telegram small{display:block;font-size:11px;font-weight:600;opacity:.85}
   .btn-outline{background:transparent;border-color:var(--line);color:var(--ink)}
   .micro{font-size:12.5px;color:var(--muted);margin-top:12px;line-height:1.5;max-width:560px}
@@ -199,9 +199,8 @@
   /* Sticky mobile bar */
   .sticky-bar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--surface);border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom));display:none;gap:10px;box-shadow:0 -8px 24px rgba(0,0,0,.08)}
   .sticky-bar a{flex:1;text-align:center;text-decoration:none;font-weight:800;border-radius:12px;padding:13px 10px;font-size:15px;min-height:48px;display:flex;align-items:center;justify-content:center;gap:8px}
-  .sticky-bar .s-play{background:#111;color:#fff}
-  @media (prefers-color-scheme: dark){.sticky-bar .s-play{background:#fff;color:#111}}
-  .sticky-bar .s-tg{background:var(--telegram);color:#fff;flex:0 0 52px;font-size:18px}
+  .sticky-bar .s-tg{background:var(--telegram);color:#fff}
+  .sticky-bar .s-play{background:var(--surface-2);color:var(--ink);border:1px solid var(--line);flex:0 0 52px;font-size:18px}
 
   @media (max-width:860px){
     .hero-grid{grid-template-columns:1fr}
@@ -255,13 +254,13 @@
         </div>
 
         <div class="cta-row">
-          <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=sgg.garogodgam.cshww" target="_blank" rel="noopener">
-            <span class="play-mark" aria-hidden="true">▶</span>
-            <span><small>Get it on</small><span>Google Play</span></span>
-          </a>
           <a class="btn btn-telegram" href="https://t.me/daxiang0203" target="_blank" rel="noopener">
             <span aria-hidden="true">✈️</span>
             <span><small>Join us on Telegram</small><span>@daxiang0203</span></span>
+          </a>
+          <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=sgg.garogodgam.cshww" target="_blank" rel="noopener">
+            <span class="play-mark" aria-hidden="true">▶</span>
+            <span><small>Get it on</small><span>Google Play</span></span>
           </a>
         </div>
         <p class="micro">Free to download and play. <strong>Contains optional in-app purchases</strong> for virtual coin packs — purchases are never required to play. See the in-app purchase disclosure below. By downloading, you confirm you are 18 or older.</p>
@@ -400,10 +399,10 @@
   <section style="padding-top:8px">
     <div class="final">
       <h2>Ready to spin — for fun only?</h2>
-      <p>Download Sacred Gem Seal free on Google Play, or follow @daxiang0203 on Telegram for daily virtual-coin bonus reminders.</p>
+      <p>Follow @daxiang0203 on Telegram for daily virtual-coin bonus reminders, or download Sacred Gem Seal free on Google Play.</p>
       <div class="cta-row">
-        <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=sgg.garogodgam.cshww" target="_blank" rel="noopener"><span class="play-mark" aria-hidden="true">▶</span><span><small>Get it on</small><span>Google Play</span></span></a>
         <a class="btn btn-telegram" href="https://t.me/daxiang0203" target="_blank" rel="noopener"><span aria-hidden="true">✈️</span><span><small>Telegram</small><span>@daxiang0203</span></span></a>
+        <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=sgg.garogodgam.cshww" target="_blank" rel="noopener"><span class="play-mark" aria-hidden="true">▶</span><span><small>Get it on</small><span>Google Play</span></span></a>
       </div>
       <p class="micro" style="text-align:center">18+ only • Free to play • Contains optional in-app purchases • No real-money gambling • No real-money prizes</p>
     </div>
@@ -437,8 +436,8 @@
 
 <!-- Sticky mobile bar -->
 <div class="sticky-bar" aria-label="Quick actions">
-  <a class="s-play" href="https://play.google.com/store/apps/details?id=sgg.garogodgam.cshww" target="_blank" rel="noopener">▶ Get it on Google Play</a>
-  <a class="s-tg" href="https://t.me/daxiang0203" target="_blank" rel="noopener" aria-label="Open Telegram @daxiang0203">✈️</a>
+  <a class="s-tg" href="https://t.me/daxiang0203" target="_blank" rel="noopener">✈️ Join Telegram — @daxiang0203</a>
+  <a class="s-play" href="https://play.google.com/store/apps/details?id=sgg.garogodgam.cshww" target="_blank" rel="noopener" aria-label="Get it on Google Play">▶</a>
 </div>
 
 <script>
